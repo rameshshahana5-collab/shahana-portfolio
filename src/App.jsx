@@ -93,9 +93,13 @@ function App() {
     GitHub ↗
   </a>
 
-  <a href="#" target="_blank" rel="noreferrer">
-    LinkedIn ↗
-  </a>
+  <a
+  href="https://www.linkedin.com/in/shahana-ramesh-76b9b2387"
+  target="_blank"
+  rel="noreferrer"
+>
+  LinkedIn
+</a>
 </div>
 
         </div>
