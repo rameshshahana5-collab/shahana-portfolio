@@ -1,0 +1,24 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0b1120;
+  color: #ffffff;
+}
+
+button, a {
+  font-family: inherit;
+}
+
+::selection {
+  background: #38bdf8;
+  color: #0b1120;
+}
